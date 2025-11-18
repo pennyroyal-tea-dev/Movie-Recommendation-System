@@ -1,5 +1,5 @@
 # Use an official Python runtime as a parent image
-FROM python:3.8
+FROM python3.8
 
 # Set the working directory to /app
 WORKDIR /application
@@ -17,7 +17,7 @@ COPY . .
 EXPOSE 8000
 
 # Set environment variables
-ENV PYTHONUNBUFFERED 1
+#ENV PYTHONUNBUFFERED 1
 
 # Run the application with Flask's development server
 CMD ["python", "application.py"]
